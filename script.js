@@ -1,6 +1,6 @@
 let numeroSecreto = Math.floor(Math.random()  * 15) + 1;
 
-function vererificar() {
+function verificar() {
     let palpite = document.getElementyByid("inputNumero"). value;
 
     if (palpite == numeroSecreto) {
